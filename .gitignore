@@ -21,3 +21,6 @@ CMakeUserPresets.json
 cmake-build-debug/
 .idea/
 .DS_Store
+out/
+.vs/
+

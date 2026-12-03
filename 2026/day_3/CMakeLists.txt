@@ -1,0 +1,4 @@
+add_executable(day_3 main.cpp)
+
+
+

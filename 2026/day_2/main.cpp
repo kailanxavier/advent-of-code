@@ -6,6 +6,7 @@
 #include <iostream>
 #include <string>
 #include <string_view>
+#include <array>
 
 static const std::string_view order = "roygbv";
 
